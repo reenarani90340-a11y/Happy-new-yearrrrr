@@ -1,0 +1,679 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jay — New Year 2027 Gift</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="aa5e28f8b36d7804===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F2CC8F',
+        'light-primary': '#9A442D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E07A5F',
+        'light-on-primary-container': '#5B1604',
+        'light-secondary': '#765A28',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED799',
+        'light-on-secondary-container': '#785C2A',
+        'light-tertiary': '#006B5B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#19A992',
+        'light-on-tertiary-container': '#00362D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#1D1B1A',
+        'light-surface': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2F0',
+        'light-surface-container': '#F3ECEA',
+        'light-surface-container-high': '#EDE7E5',
+        'light-surface-container-highest': '#E7E1DF',
+        'light-on-surface': '#1D1B1A',
+        'light-surface-variant': '#F9DCD6',
+        'light-on-surface-variant': '#55423E',
+        'light-outline': '#88726D',
+        'light-outline-variant': '#DBC1BA',
+        'dark-primary': '#FFB4A1',
+        'dark-on-primary': '#5D1805',
+        'dark-primary-container': '#E07A5F',
+        'dark-on-primary-container': '#5B1604',
+        'dark-secondary': '#E6C185',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#5C4212',
+        'dark-on-secondary-container': '#D4B075',
+        'dark-tertiary': '#5EDBC1',
+        'dark-on-tertiary': '#00382F',
+        'dark-tertiary-container': '#19A992',
+        'dark-on-tertiary-container': '#00362D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151312',
+        'dark-on-background': '#E7E1DF',
+        'dark-surface': '#151312',
+        'dark-surface-container-lowest': '#100E0D',
+        'dark-surface-container-low': '#1D1B1A',
+        'dark-surface-container': '#211F1E',
+        'dark-surface-container-high': '#2C2928',
+        'dark-surface-container-highest': '#373433',
+        'dark-on-surface': '#E7E1DF',
+        'dark-surface-variant': '#55423E',
+        'dark-on-surface-variant': '#DBC1BA',
+        'dark-outline': '#A38B86',
+        'dark-outline-variant': '#55423E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col">
+
+    <!-- Sticky Tactical Header & Progress Tracker -->
+    <header class="sticky top-0 z-20 bg-dark-surface-container-lowest border-b border-dark-outline-variant px-page-margin py-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-dark-secondary text-title-lg" aria-hidden="true">shield</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">File // Jay-23</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">New Year 2027 Briefing</span>
+          </div>
+        </div>
+
+        <!-- COMPONENT: badge-status -->
+        <span id="progress-badge" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary-container text-dark-secondary border border-dark-outline-variant">
+          <span id="progress-text" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">0 / 4 READ</span>
+        </span>
+      </div>
+
+      <!-- Thin Progress Bar -->
+      <div class="mt-gutter-sm w-full h-1 rounded-full bg-dark-surface-container-high overflow-hidden">
+        <div id="progress-bar" class="h-full bg-dark-primary transition-transform duration-surface-enter ease-surface-enter origin-left" style="transform: scaleX(0);"></div>
+      </div>
+    </header>
+
+    <!-- Main Vertical Timeline Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Hero Briefing Section -->
+      <section aria-labelledby="hero-title" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase">Year 2027 // 2 Years Strong</span>
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 id="hero-title" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface text-balance">
+            Happy New Year, Jay.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose">
+            Twenty-three looks good on you. Two years ago we randomly crossed paths in a comment section—and somehow you became the elder brother and best friend I never had. Tap every note and photo to unlock our 2027 briefing.
+          </p>
+        </div>
+
+        <!-- Featured Clickable Photo Card -->
+        <!-- COMPONENT: card-interactive-2 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-photo-index="0" class="photo-trigger rounded bg-dark-surface-container border border-dark-outline-variant overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <div class="relative bg-dark-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVFSFCrr3-S-L20euU4xmCbdGnxyu-tlwADtpZW3DXDc0HC1TWzk4wf9JM3x-oYTLTFB4D0ZepLijYJBbwZCosK3w1Cpw614xvQJgjpSlHrHJMwvFpy8FjqmrBscF8t6RS_T_LGNAJCSSh50YI0ZE1ZuQUAkEpVhJ8CmVbt33ic9FdzxF54glkSqk1dSSQgKwD93bNQ6PMhKYZ7j-hqAzCRCihEhRYunC1JAp0D0_B7ribpfWj0CsJ3vJ0DYY" alt="Jay and his best friend smiling side by side" class="w-full h-72 object-cover object-top" data-stitch-original-src="87f20015806d995a===../../images/jay_brothers_photo.jpg">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Archive Photo // Tap to inspect</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Brothers By Choice</span>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">open_in_full</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vertical Timeline: Alternating Clickable Paragraphs & Photo Carousel -->
+      <section aria-label="Interactive story timeline" class="relative flex flex-col gap-gutter-lg pl-gutter-md border-l border-dark-outline-variant">
+
+        <!-- Timeline Node 1: Clickable Paragraph -->
+        <div class="relative flex flex-col gap-gutter-sm">
+          <span class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-primary border border-dark-surface" aria-hidden="true"></span>
+
+          <!-- COMPONENT: accordion-single -->
+          <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" data-log-id="log-1" class="story-log group rounded bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change open:bg-dark-surface-container-high open:border-dark-secondary">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Log 01 // Origin Story</span>
+                  <span class="log-status shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Tap to read</span>
+                  </span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">How a comment section started it all</span>
+              </div>
+              <span class="material-symbols-outlined text-dark-primary transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface text-pretty">
+                Most people meet in school or down the street. We met two years ago in a random comment section—and somehow one reply turned into two years of non-stop conversations, inside jokes, and having each other&#39;s backs across the distance.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Different places, same wavelength. You went from a stranger on my screen to the elder brother I actually listen to.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <!-- Timeline Node 2: Clickable Paragraph -->
+        <div class="relative flex flex-col gap-gutter-sm">
+          <span class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-secondary border border-dark-surface" aria-hidden="true"></span>
+
+          <!-- COMPONENT: accordion-single -->
+          <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" data-log-id="log-2" class="story-log group rounded bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change open:bg-dark-surface-container-high open:border-dark-secondary">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Log 02 // Co-Pilot</span>
+                  <span class="log-status shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Tap to read</span>
+                  </span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Late-night calls &amp; unfiltered chaos</span>
+              </div>
+              <span class="material-symbols-outlined text-dark-primary transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface text-pretty">
+                Honestly, my favorite memories aren&#39;t about being in the same room—they&#39;re the 2 AM voice notes, the debates over nothing, and the random memes that fix a terrible week.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Even from miles away, you always show up when it counts. That means more than I ever say out loud.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <!-- Timeline Node 3: Interactive Photo Gallery & Memories -->
+        <div class="relative flex flex-col gap-gutter-sm">
+          <span class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-tertiary border border-dark-surface" aria-hidden="true"></span>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Memory Vault // 4 Snapshots</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface text-balance">Photo Gallery &amp; Memories</h2>
+              </div>
+              <span id="gallery-liked-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary tabular-nums shrink-0">0 LIKED</span>
+            </header>
+
+            <!-- Year Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter memories by year">
+              <button type="button" data-filter="all" class="gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm border border-dark-primary transition-colors duration-state-change">All (4)</button>
+              <button type="button" data-filter="2025" class="gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm border border-dark-outline-variant transition-colors duration-state-change">2025</button>
+              <button type="button" data-filter="2026" class="gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm border border-dark-outline-variant transition-colors duration-state-change">2026</button>
+              <button type="button" data-filter="2027" class="gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm border border-dark-outline-variant transition-colors duration-state-change">2027</button>
+            </div>
+
+            <!-- 2x2 Interactive Photo Grid -->
+            <div id="memory-grid" class="grid grid-cols-2 gap-gutter-sm items-stretch">
+              <div role="button" tabindex="0" data-photo-index="0" data-year="2025" class="gallery-card photo-trigger h-full rounded-sm overflow-hidden bg-dark-surface-container-high border border-dark-outline-variant flex flex-col cursor-pointer transition-colors duration-state-change hover:border-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVFSFCrr3-S-L20euU4xmCbdGnxyu-tlwADtpZW3DXDc0HC1TWzk4wf9JM3x-oYTLTFB4D0ZepLijYJBbwZCosK3w1Cpw614xvQJgjpSlHrHJMwvFpy8FjqmrBscF8t6RS_T_LGNAJCSSh50YI0ZE1ZuQUAkEpVhJ8CmVbt33ic9FdzxF54glkSqk1dSSQgKwD93bNQ6PMhKYZ7j-hqAzCRCihEhRYunC1JAp0D0_B7ribpfWj0CsJ3vJ0DYY" alt="Jay and his best friend smiling side by side" class="w-full h-28 object-cover object-top" data-stitch-original-src="87f20015806d995a===../../images/jay_brothers_photo.jpg">
+                <div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">2025</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Brothers By Choice</span>
+                </div>
+              </div>
+
+              <div role="button" tabindex="0" data-photo-index="1" data-year="2025" class="gallery-card photo-trigger h-full rounded-sm overflow-hidden bg-dark-surface-container-high border border-dark-outline-variant flex flex-col cursor-pointer transition-colors duration-state-change hover:border-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1ixmkdB9yqQq8TF2h2zuikR6uT_Vx7juNyNoIsK4vXQ4h-0ga_IQKHy0XMzLfAkbgnmJ5Sed7NGmJ0rR_aOlCUehn8jq0cjwJCmUdObUTg7W8e6KJ4pVsPpuSggWHetNOmqfom-HuwjyrMzU7wbwxHsgYA5lgET_Ai-_2L_z5xcTQgZcd649xSLesw42s0c4sZRQ4U7ikq_44H1jXiVVRRo2nI79TEWZD1LA1SuIattnJgXnUTWYBz6gLwnPoDU8" alt="Smartphone at golden hour representing first comment" class="w-full h-28 object-cover object-center" data-stitch-original-src="a324835a7cacaeee===../../images/memory_comment_origin.jpg">
+                <div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">2025</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">First Comment</span>
+                </div>
+              </div>
+
+              <div role="button" tabindex="0" data-photo-index="2" data-year="2026" class="gallery-card photo-trigger h-full rounded-sm overflow-hidden bg-dark-surface-container-high border border-dark-outline-variant flex flex-col cursor-pointer transition-colors duration-state-change hover:border-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuIoIaq5TjbvYDAvftTRIlxPrU-Hqefptq0sSAe4kX68LC-a_sdzQ6NgxTma9tjSNNbeCMC7zLQsDpFUaMndYjA5lRM3U_0IaXbIzCUzlnGWCdaxgdpVVGAMa0t1-SSUfGlJLjL1TPXfkouyldai2JZc4iX1yWwr_ZXBe1vkPCwSK8iuFPx6Kcc-9NvjG7LMv52Qs65WLZcRP3c2ZjY-xVZ0JZtE-dg51vgej9MLURTl098hllRvF4MCzb_yEFsTGA" alt="Late-night phone chat and headphones on desk" class="w-full h-28 object-cover object-center" data-stitch-original-src="ec391f312e7be1e8===../../images/memory_late_night_chat.jpg">
+                <div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">2026</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">2 AM Chats</span>
+                </div>
+              </div>
+
+              <div role="button" tabindex="0" data-photo-index="3" data-year="2027" class="gallery-card photo-trigger h-full rounded-sm overflow-hidden bg-dark-surface-container-high border border-dark-outline-variant flex flex-col cursor-pointer transition-colors duration-state-change hover:border-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBE3Zn9HAchD9ZBFU0W2Fl97c6UwQOpVGcJkfRK9DBkAyDj49mKY2kN29GkQZHSCzZY-a_NIyt03CwQhbN9cQNG6n8Jx0AfXzn_8BFIJI5flU4Nlej4LSzjwGcMbTzHvPPWnvqmvjswwrQ4u45a8QYvoBpX2Tnv3TImRwPFAYJVAXbHdLDWvxg3EkMadHlNFbmrVpxtuyxJyZm8KKr5138omeiNXBDbhQCVqyvkw74SkKOFzO8KrSriij9y0iFUPIk" alt="New Year rooftop sparklers" class="w-full h-28 object-cover object-center" data-stitch-original-src="85b36655d1cc4093===../../images/memory_new_year_sparks.jpg">
+                <div class="p-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">2027</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Into 2027</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inline Memory Note Toggle -->
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Tap any snapshot to inspect</span>
+              <button id="toggle-caption-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high text-dark-secondary border border-dark-outline-variant font-label hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">notes</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Squad note</span>
+              </button>
+            </div>
+
+            <div id="caption-drawer" hidden class="rounded-sm bg-dark-surface-container-low border border-dark-outline-variant p-gutter-sm">
+              <p id="caption-drawer-text" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+                Every snapshot here is a chapter of our two-year friendship—tap any card above to zoom in, read the full memory, and heart your favorites.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Timeline Node 4: Clickable Paragraph -->
+        <div class="relative flex flex-col gap-gutter-sm">
+          <span class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-primary border border-dark-surface" aria-hidden="true"></span>
+
+          <!-- COMPONENT: accordion-single -->
+          <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" data-log-id="log-3" class="story-log group rounded bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change open:bg-dark-surface-container-high open:border-dark-secondary">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Log 03 // Age 23</span>
+                  <span class="log-status shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Tap to read</span>
+                  </span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Proud of the man you&#39;re becoming</span>
+              </div>
+              <span class="material-symbols-outlined text-dark-primary transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface text-pretty">
+                Watching you navigate 23—handling pressure quietly, chasing your goals, and still checking in from miles away to make sure I&#39;m doing okay—is genuinely inspiring.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                You don&#39;t need a suit of armor to be the strongest person in the squad. You already are.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <!-- Timeline Node 5: Clickable Paragraph -->
+        <div class="relative flex flex-col gap-gutter-sm">
+          <span class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-secondary border border-dark-surface" aria-hidden="true"></span>
+
+          <!-- COMPONENT: accordion-single -->
+          <details data-component-id="accordion-single" data-component-type="accordion" data-component-variant="single" data-log-id="log-4" class="story-log group rounded bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change open:bg-dark-surface-container-high open:border-dark-secondary">
+            <summary class="flex items-center justify-between gap-gutter-md p-gutter-md cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Log 04 // 2027 Pact</span>
+                  <span class="log-status shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Tap to read</span>
+                  </span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">What I wish for you in 2027</span>
+              </div>
+              <span class="material-symbols-outlined text-dark-primary transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-gutter-md pb-gutter-md pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface text-pretty">
+                In 2027, I hope you get every win you&#39;ve been quietly working for, zero unnecessary stress, and maybe—just maybe—we finally pull off that in-person hangout.
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Whatever missions 2027 throws at us, we&#39;re tackling them side by side—different cities, same squad, bigger year.
+              </p>
+            </div>
+          </details>
+        </div>
+
+      </section>
+
+      <!-- Final New Year 2027 Unlock Card -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded bg-dark-surface-container-high border border-dark-secondary p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">Final Protocol // 2027</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance">
+              Ready for 2027, Jay?
+            </h2>
+          </div>
+          <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">celebration</span>
+        </header>
+
+        <div>
+          <p id="pact-message" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+            Tap below to lock in our 2027 squad pact and reveal one last secret note.
+          </p>
+        </div>
+
+        <div id="secret-note" hidden class="rounded-sm bg-dark-surface-container border border-dark-tertiary p-gutter-sm flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-tertiary uppercase">Secret Note Unlocked</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+            P.S. Two years down, a lifetime to go. Whenever we finally meet up in person, first coffee or dinner is on me. Happy New Year, Jay.
+          </p>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-sm">
+          <span id="toast-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">TOASTS: 0</span>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button id="claim-toast-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary border border-dark-primary font-label transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent active:scale-[0.98]">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+            <span id="claim-toast-label" data-design-text-token="label-lg" class="text-label-lg">Unlock 2027 pact</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="px-page-margin py-gutter-lg border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">MADE FOR JAY // 2027</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">2 Years • Online Brothers</span>
+    </footer>
+
+  </div>
+
+  <!-- Photo Memory Lightbox Modal -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="photo-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-title" aria-describedby="modal-tag modal-caption" class="rounded-md bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant p-gutter-md max-w-sm w-full backdrop:bg-dark-surface-container-lowest/80">
+    <header class="flex items-start justify-between gap-gutter-sm mb-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span id="modal-tag" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">MEMORY ARCHIVE // 01</span>
+        <h2 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Brothers By Choice</h2>
+      </div>
+      <button id="modal-close-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="mb-gutter-md flex flex-col gap-gutter-sm">
+      <img id="modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCVFSFCrr3-S-L20euU4xmCbdGnxyu-tlwADtpZW3DXDc0HC1TWzk4wf9JM3x-oYTLTFB4D0ZepLijYJBbwZCosK3w1Cpw614xvQJgjpSlHrHJMwvFpy8FjqmrBscF8t6RS_T_LGNAJCSSh50YI0ZE1ZuQUAkEpVhJ8CmVbt33ic9FdzxF54glkSqk1dSSQgKwD93bNQ6PMhKYZ7j-hqAzCRCihEhRYunC1JAp0D0_B7ribpfWj0CsJ3vJ0DYY" alt="Enlarged memory photo" class="w-full h-64 object-cover object-top rounded-sm border border-dark-outline-variant" data-stitch-original-src="87f20015806d995a===../../images/jay_brothers_photo.jpg">
+      <p id="modal-caption" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface text-pretty">
+        Two years of friendship that started in a comment section and turned into real brotherhood.
+      </p>
+    </div>
+
+    <footer class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-xs">
+        <button id="modal-heart-btn" type="button" aria-label="Heart this memory" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-dark-surface-container text-dark-primary border border-dark-outline-variant font-label hover:bg-dark-surface-container-highest">
+          <span id="modal-heart-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+        </button>
+        <button id="modal-next-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container text-dark-secondary border border-dark-outline-variant font-label hover:bg-dark-surface-container-highest">
+          <span data-design-text-token="label-lg" class="text-label-lg">Next photo</span>
+        </button>
+      </div>
+      <button id="modal-done-btn" type="button" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+        <span data-design-text-token="label-lg" class="text-label-lg">Back to timeline</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script data-stitch-original-script="87f20015806d995a===../../images/jay_brothers_photo.jpg|||a324835a7cacaeee===../../images/memory_comment_origin.jpg|||ec391f312e7be1e8===../../images/memory_late_night_chat.jpg|||85b36655d1cc4093===../../images/memory_new_year_sparks.jpg">
+    (function () {
+      const photos = [
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrCVFSFCrr3-S-L20euU4xmCbdGnxyu-tlwADtpZW3DXDc0HC1TWzk4wf9JM3x-oYTLTFB4D0ZepLijYJBbwZCosK3w1Cpw614xvQJgjpSlHrHJMwvFpy8FjqmrBscF8t6RS_T_LGNAJCSSh50YI0ZE1ZuQUAkEpVhJ8CmVbt33ic9FdzxF54glkSqk1dSSQgKwD93bNQ6PMhKYZ7j-hqAzCRCihEhRYunC1JAp0D0_B7ribpfWj0CsJ3vJ0DYY',
+          tag: 'MEMORY ARCHIVE // 2025',
+          title: '01 // Brothers By Choice',
+          caption: 'Two years of friendship that started in a comment section and turned into real brotherhood.'
+        },
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrD1ixmkdB9yqQq8TF2h2zuikR6uT_Vx7juNyNoIsK4vXQ4h-0ga_IQKHy0XMzLfAkbgnmJ5Sed7NGmJ0rR_aOlCUehn8jq0cjwJCmUdObUTg7W8e6KJ4pVsPpuSggWHetNOmqfom-HuwjyrMzU7wbwxHsgYA5lgET_Ai-_2L_z5xcTQgZcd649xSLesw42s0c4sZRQ4U7ikq_44H1jXiVVRRo2nI79TEWZD1LA1SuIattnJgXnUTWYBz6gLwnPoDU8',
+          tag: 'MEMORY ARCHIVE // 2025',
+          title: '02 // First Comment',
+          caption: 'One random reply in a comment section kicked off two years of daily laughs, advice, and backing each other up.'
+        },
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrAuIoIaq5TjbvYDAvftTRIlxPrU-Hqefptq0sSAe4kX68LC-a_sdzQ6NgxTma9tjSNNbeCMC7zLQsDpFUaMndYjA5lRM3U_0IaXbIzCUzlnGWCdaxgdpVVGAMa0t1-SSUfGlJLjL1TPXfkouyldai2JZc4iX1yWwr_ZXBe1vkPCwSK8iuFPx6Kcc-9NvjG7LMv52Qs65WLZcRP3c2ZjY-xVZ0JZtE-dg51vgej9MLURTl098hllRvF4MCzb_yEFsTGA',
+          tag: 'MEMORY ARCHIVE // 2026',
+          title: '03 // 2 AM Chats',
+          caption: 'Two years of late-night DMs, voice notes, and random comment-section energy that turned into real brotherhood.'
+        },
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrBE3Zn9HAchD9ZBFU0W2Fl97c6UwQOpVGcJkfRK9DBkAyDj49mKY2kN29GkQZHSCzZY-a_NIyt03CwQhbN9cQNG6n8Jx0AfXzn_8BFIJI5flU4Nlej4LSzjwGcMbTzHvPPWnvqmvjswwrQ4u45a8QYvoBpX2Tnv3TImRwPFAYJVAXbHdLDWvxg3EkMadHlNFbmrVpxtuyxJyZm8KKr5138omeiNXBDbhQCVqyvkw74SkKOFzO8KrSriij9y0iFUPIk',
+          tag: 'MEMORY ARCHIVE // 2027',
+          title: '04 // Heading Into 2027',
+          caption: 'Here is to year three—same squad, bigger wins, and hopefully our first real-life hangout.'
+        }
+      ];
+
+      let currentPhotoIndex = 0;
+      const readLogs = new Set();
+      const likedPhotos = new Set();
+      let toastCount = 0;
+
+      // Story Log Accordions & Progress
+      const storyLogs = document.querySelectorAll('.story-log');
+      const progressText = document.getElementById('progress-text');
+      const progressBar = document.getElementById('progress-bar');
+
+      function updateProgress() {
+        const total = storyLogs.length;
+        const count = readLogs.size;
+        if (progressText) {
+          progressText.textContent = count + ' / ' + total + ' READ';
+        }
+        if (progressBar) {
+          progressBar.style.transform = 'scaleX(' + (count / total) + ')';
+        }
+      }
+
+      storyLogs.forEach(function (detailsEl) {
+        detailsEl.addEventListener('toggle', function () {
+          const logId = detailsEl.getAttribute('data-log-id');
+          const statusEl = detailsEl.querySelector('.log-status');
+          if (detailsEl.open && logId) {
+            readLogs.add(logId);
+            if (statusEl) {
+              statusEl.className = 'log-status shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-tertiary';
+              statusEl.innerHTML = '<span class="material-symbols-outlined text-label-sm" aria-hidden="true">check_circle</span><span data-design-text-token="label-sm" class="font-label text-label-sm">Unlocked</span>';
+            }
+            updateProgress();
+          }
+        });
+      });
+
+      // Gallery Year Filters & Squad Note Drawer
+      const filterBtns = document.querySelectorAll('.gallery-filter');
+      const galleryCards = document.querySelectorAll('.gallery-card');
+      const captionDrawer = document.getElementById('caption-drawer');
+      const toggleCaptionBtn = document.getElementById('toggle-caption-btn');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) {
+            if (b === btn) {
+              b.className = 'gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm border border-dark-primary transition-colors duration-state-change';
+            } else {
+              b.className = 'gallery-filter px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm border border-dark-outline-variant transition-colors duration-state-change';
+            }
+          });
+          galleryCards.forEach(function (card) {
+            const year = card.getAttribute('data-year');
+            card.hidden = (filter !== 'all' && year !== filter);
+          });
+        });
+      });
+
+      if (toggleCaptionBtn && captionDrawer) {
+        toggleCaptionBtn.addEventListener('click', function () {
+          captionDrawer.hidden = !captionDrawer.hidden;
+        });
+      }
+
+      // Photo Lightbox Modal & Heart Toggle
+      const photoModal = document.getElementById('photo-modal');
+      const modalImg = document.getElementById('modal-img');
+      const modalTag = document.getElementById('modal-tag');
+      const modalTitle = document.getElementById('modal-title');
+      const modalCaption = document.getElementById('modal-caption');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+      const modalDoneBtn = document.getElementById('modal-done-btn');
+      const modalNextBtn = document.getElementById('modal-next-btn');
+      const modalHeartBtn = document.getElementById('modal-heart-btn');
+      const modalHeartIcon = document.getElementById('modal-heart-icon');
+      const galleryLikedCount = document.getElementById('gallery-liked-count');
+
+      function updateHeartUI() {
+        const isLiked = likedPhotos.has(currentPhotoIndex);
+        if (modalHeartIcon) {
+          modalHeartIcon.style.fontVariationSettings = isLiked ? "'FILL' 1" : "'FILL' 0";
+        }
+        if (galleryLikedCount) {
+          galleryLikedCount.textContent = likedPhotos.size + ' LIKED';
+        }
+      }
+
+      function openPhotoModal(index) {
+        currentPhotoIndex = (index + photos.length) % photos.length;
+        const item = photos[currentPhotoIndex];
+        if (modalImg) modalImg.src = item.src;
+        if (modalTag) modalTag.textContent = item.tag;
+        if (modalTitle) modalTitle.textContent = item.title;
+        if (modalCaption) modalCaption.textContent = item.caption;
+        updateHeartUI();
+        if (photoModal && typeof photoModal.showModal === 'function') {
+          if (!photoModal.open) photoModal.showModal();
+        }
+      }
+
+      document.querySelectorAll('.photo-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const idx = Number(trigger.getAttribute('data-photo-index') || 0);
+          openPhotoModal(idx);
+        });
+        trigger.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const idx = Number(trigger.getAttribute('data-photo-index') || 0);
+            openPhotoModal(idx);
+          }
+        });
+      });
+
+      if (modalHeartBtn) {
+        modalHeartBtn.addEventListener('click', function () {
+          if (likedPhotos.has(currentPhotoIndex)) {
+            likedPhotos.delete(currentPhotoIndex);
+          } else {
+            likedPhotos.add(currentPhotoIndex);
+          }
+          updateHeartUI();
+        });
+      }
+
+      if (modalCloseBtn && photoModal) {
+        modalCloseBtn.addEventListener('click', function () { photoModal.close(); });
+      }
+      if (modalDoneBtn && photoModal) {
+        modalDoneBtn.addEventListener('click', function () { photoModal.close(); });
+      }
+      if (modalNextBtn) {
+        modalNextBtn.addEventListener('click', function () {
+          openPhotoModal(currentPhotoIndex + 1);
+        });
+      }
+
+      // Final 2027 Pact Button
+      const claimBtn = document.getElementById('claim-toast-btn');
+      const claimLabel = document.getElementById('claim-toast-label');
+      const secretNote = document.getElementById('secret-note');
+      const toastCountEl = document.getElementById('toast-count');
+      const pactMsg = document.getElementById('pact-message');
+
+      if (claimBtn) {
+        claimBtn.addEventListener('click', function () {
+          toastCount += 1;
+          if (secretNote) secretNote.hidden = false;
+          if (toastCountEl) toastCountEl.textContent = 'TOASTS: ' + toastCount;
+          if (claimLabel) claimLabel.textContent = 'Send another cheer';
+          if (pactMsg) pactMsg.textContent = '2027 Squad Pact locked in. Happy New Year, Jay!';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

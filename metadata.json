@@ -1,0 +1,6 @@
+{
+  "name": "Jay — New Year 2027 Gift",
+  "description": "An interactive New Year 2027 briefing, timeline, and memory archive celebrating two years of friendship and brotherhood with Jay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #F2CC8F;
+
+  --color-dark-primary: #FFB4A1;
+  --color-dark-on-primary: #5D1805;
+  --color-dark-primary-container: #E07A5F;
+  --color-dark-on-primary-container: #5B1604;
+
+  --color-dark-secondary: #E6C185;
+  --color-dark-on-secondary: #422C00;
+  --color-dark-secondary-container: #5C4212;
+  --color-dark-on-secondary-container: #D4B075;
+
+  --color-dark-tertiary: #5EDBC1;
+  --color-dark-on-tertiary: #00382F;
+  --color-dark-tertiary-container: #19A992;
+  --color-dark-on-tertiary-container: #00362D;
+
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #151312;
+  --color-dark-on-background: #E7E1DF;
+  --color-dark-surface: #151312;
+  --color-dark-surface-container-lowest: #100E0D;
+  --color-dark-surface-container-low: #1D1B1A;
+  --color-dark-surface-container: #211F1E;
+  --color-dark-surface-container-high: #2C2928;
+  --color-dark-surface-container-highest: #373433;
+  --color-dark-on-surface: #E7E1DF;
+  --color-dark-surface-variant: #55423E;
+  --color-dark-on-surface-variant: #DBC1BA;
+  --color-dark-outline: #A38B86;
+  --color-dark-outline-variant: #55423E;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  html {
+    background-color: #151312;
+    color: #E7E1DF;
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #151312;
+    color: #E7E1DF;
+    font-family: "DM Sans", system-ui, sans-serif;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@keyframes confetti-float {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 0px), var(--ty, -120px), 0) scale(0.6) rotate(var(--rot, 240deg));
+  }
+}
+
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes note-reveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-confetti {
+  animation: confetti-float 1100ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-enter {
+  animation: modal-enter 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-note-reveal {
+  animation: note-reveal 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-confetti,
+  .animate-modal-enter,
+  .animate-note-reveal {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
